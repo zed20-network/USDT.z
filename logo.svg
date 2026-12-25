@@ -1,202 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 100 100">
   <defs>
-    <!-- Metallic Gold Outer Rim -->
-    <linearGradient id="goldOuter" x1="12%" y1="8%" x2="88%" y2="92%">
-      <stop offset="0%" stop-color="#9c7a1c"/>
-      <stop offset="14%" stop-color="#f9e79b"/>
-      <stop offset="28%" stop-color="#d6b13e"/>
-      <stop offset="45%" stop-color="#fff7cc"/>
-      <stop offset="62%" stop-color="#c89f28"/>
-      <stop offset="80%" stop-color="#f3dc7d"/>
-      <stop offset="100%" stop-color="#755810"/>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7e38d"/>
+      <stop offset="50%" stop-color="#c99e32"/>
+      <stop offset="100%" stop-color="#f3d673"/>
     </linearGradient>
-
-    <linearGradient id="goldBevel" x1="85%" y1="10%" x2="15%" y2="90%">
-      <stop offset="0%" stop-color="#fff8d6"/>
-      <stop offset="25%" stop-color="#d8b444"/>
-      <stop offset="50%" stop-color="#8c6b16"/>
-      <stop offset="75%" stop-color="#f5e08c"/>
-      <stop offset="100%" stop-color="#6a4f0c"/>
-    </linearGradient>
-
-    <linearGradient id="goldInnerTrack" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f5df85"/>
-      <stop offset="30%" stop-color="#b58e20"/>
-      <stop offset="55%" stop-color="#fff4b8"/>
-      <stop offset="80%" stop-color="#9e7916"/>
-      <stop offset="100%" stop-color="#e8c85b"/>
-    </linearGradient>
-
-    <!-- Silver Ring & Monogram Metals -->
-    <linearGradient id="silverRing" x1="15%" y1="10%" x2="85%" y2="90%">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="28%" stop-color="#e4e9ee"/>
-      <stop offset="52%" stop-color="#b6bfc8"/>
-      <stop offset="76%" stop-color="#f5f7fa"/>
-      <stop offset="100%" stop-color="#8e97a1"/>
-    </linearGradient>
-
-    <linearGradient id="monogramFace" x1="18%" y1="12%" x2="82%" y2="88%">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="35%" stop-color="#f6f8fa"/>
-      <stop offset="70%" stop-color="#dce2e8"/>
-      <stop offset="100%" stop-color="#c2cad2"/>
-    </linearGradient>
-
-    <linearGradient id="monogramSide" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#aeb7c0"/>
-      <stop offset="50%" stop-color="#808993"/>
-      <stop offset="100%" stop-color="#59616a"/>
-    </linearGradient>
-
-    <!-- Emerald Green Recessed Field -->
-    <radialGradient id="emeraldField" cx="44%" cy="38%" r="58%">
-      <stop offset="0%" stop-color="#1bb35c"/>
-      <stop offset="32%" stop-color="#0f8a44"/>
-      <stop offset="68%" stop-color="#075e2c"/>
-      <stop offset="92%" stop-color="#033d1b"/>
-      <stop offset="100%" stop-color="#01240f"/>
+    <radialGradient id="greenBg" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#0d9b54"/>
+      <stop offset="100%" stop-color="#04592c"/>
     </radialGradient>
-
-    <!-- 3D Extrusion & Drop Shadow for Monogram -->
-    <filter id="monogramShadow" x="-15%" y="-15%" width="135%" height="135%">
-      <feDropShadow dx="7" dy="11" stdDeviation="6" flood-color="#001b0c" flood-opacity="0.78"/>
-      <feDropShadow dx="2" dy="4" stdDeviation="2" flood-color="#000000" flood-opacity="0.45"/>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="1.2" dy="1.6" stdDeviation="1" flood-color="#01240f" flood-opacity="0.75"/>
     </filter>
-
-    <filter id="ringShadow" x="-10%" y="-10%" width="120%" height="120%">
-      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#001c0d" flood-opacity="0.75"/>
-    </filter>
-
-    <filter id="textShadow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="2" dy="4" stdDeviation="3" flood-color="#001a0b" flood-opacity="0.85"/>
-    </filter>
-
-    <!-- Exact Top Half of the Symmetric Monogram -->
-    <g id="topHalf">
-      <!-- Vertical Top Stem -->
-      <rect x="375" y="164" width="50" height="106"/>
-
-      <!-- Top-Right Horizontal Bar -->
-      <rect x="375" y="210" width="188" height="52"/>
-
-      <!-- Main Diagonal Slash (Upper Half: Top-Right to Center 400,400) -->
-      <polygon points="550,210 563,210 563,262 430,410 370,360"/>
-
-      <!-- Upper-Left C-Loop -->
-      <path d="M 375,210
-               H 326
-               L 288,272
-               C 268,302 265,342 286,372
-               L 315,402
-               L 352,362
-               L 330,342
-               C 316,326 316,302 332,282
-               L 350,262
-               H 375 Z"/>
-
-      <!-- Detached Top-Left Corner Wedge -->
-      <polygon points="232,210 304,210 268,272 232,272"/>
-    </g>
   </defs>
 
-  <!-- ================= OUTER GOLD COIN RIM ================= -->
-  <!-- Outer Dark Bevel -->
-  <circle cx="400" cy="400" r="396" fill="#5e460d"/>
-  <!-- Main Gold Rim -->
-  <circle cx="400" cy="400" r="392" fill="url(#goldOuter)"/>
-  <!-- Outer Highlight Lip -->
-  <circle cx="400" cy="400" r="385" fill="none" stroke="#fff8d4" stroke-opacity="0.55" stroke-width="3"/>
-  <!-- Recessed Gold Bevel -->
-  <circle cx="400" cy="400" r="372" fill="url(#goldBevel)"/>
-  <!-- Dark Emerald Groove -->
-  <circle cx="400" cy="400" r="358" fill="#0c3b1e"/>
-  <circle cx="400" cy="400" r="356" fill="none" stroke="#02210f" stroke-width="5"/>
+  <!-- Outer Gold Coin Rim -->
+  <circle cx="50" cy="50" r="48" fill="url(#gold)" stroke="#8c6816" stroke-width="1.5"/>
+  <circle cx="50" cy="50" r="43" fill="url(#greenBg)" stroke="#e6c465" stroke-width="1.5"/>
 
-  <!-- Inner Gold Track Ring -->
-  <circle cx="400" cy="400" r="342" fill="none" stroke="url(#goldInnerTrack)" stroke-width="22"/>
-  <circle cx="400" cy="400" r="331" fill="none" stroke="#6e5210" stroke-width="3"/>
-  <circle cx="400" cy="400" r="353" fill="none" stroke="#f7e28c" stroke-width="2.5"/>
+  <!-- Inner White/Silver Arc -->
+  <path d="M 36 86 A 38 38 0 1 1 64 86" fill="none" stroke="#e2e8f0" stroke-width="1.8" stroke-linecap="round"/>
 
-  <!-- 4 Diagonal Notches on Gold Track -->
-  <g fill="#4f3b09" stroke="#f5df85" stroke-width="2">
-    <!-- Top-Right Notch -->
-    <rect x="626" y="150" width="26" height="16" rx="2" transform="rotate(45 639 158)"/>
-    <!-- Top-Left Notch -->
-    <rect x="148" y="150" width="26" height="16" rx="2" transform="rotate(-45 161 158)"/>
-    <!-- Bottom-Left Notch -->
-    <rect x="148" y="634" width="26" height="16" rx="2" transform="rotate(45 161 642)"/>
-    <!-- Bottom-Right Notch -->
-    <rect x="626" y="634" width="26" height="16" rx="2" transform="rotate(-45 639 642)"/>
+  <!-- Monogram Group with 3D Shadow -->
+  <g filter="url(#shadow)">
+    <!-- Dollar S-Curve -->
+    <path d="M 55 31 A 11 10 0 1 0 43 49 L 57 52 A 11 10 0 1 1 45 70" fill="none" stroke="#f8fafc" stroke-width="7.5" stroke-linecap="butt"/>
+
+    <!-- Vertical Dollar Bar -->
+    <rect x="46.5" y="21" width="7" height="58" fill="#f8fafc"/>
+
+    <!-- Z Monogram & Corner Accents -->
+    <path d="M 33 27 H 71 L 32 72 H 69" fill="none" stroke="#f8fafc" stroke-width="7.5" stroke-linejoin="miter" stroke-linecap="butt"/>
+    <polygon points="29,27 38,27 29,36" fill="#f8fafc"/>
+    <polygon points="71,72 62,72 71,63" fill="#f8fafc"/>
   </g>
 
-  <!-- Dark Groove Before Silver Ring -->
-  <circle cx="400" cy="400" r="324" fill="#06331a"/>
-  <circle cx="400" cy="400" r="320" fill="#021f0e"/>
-
-  <!-- ================= SILVER INNER RING (WITH BOTTOM GAP) ================= -->
-  <g filter="url(#ringShadow)">
-    <!-- Main Silver Ring: Arc from 113° around top to 67° (leaving bottom gap for USDT.z) -->
-    <path d="M 279,687
-             A 312,312 0 1,1 521,687
-             L 502,659
-             A 274,274 0 1,0 298,659 Z"
-          fill="url(#silverRing)"
-          stroke="#4d565f"
-          stroke-width="2"/>
-    <!-- Bright Silver Edge Highlight -->
-    <path d="M 281,684 A 308,308 0 1,1 519,684"
-          fill="none"
-          stroke="#ffffff"
-          stroke-opacity="0.85"
-          stroke-width="2.5"/>
-  </g>
-
-  <!-- ================= INNER EMERALD GREEN FIELD ================= -->
-  <circle cx="400" cy="400" r="298" fill="url(#emeraldField)"/>
-  <!-- Inner Rim Vignette Shadow -->
-  <circle cx="400" cy="400" r="296" fill="none" stroke="#001c0c" stroke-opacity="0.65" stroke-width="10"/>
-
-  <!-- ================= 3D BEVELED WHITE MONOGRAM ================= -->
-  <g filter="url(#monogramShadow)">
-    <!-- 3D Extruded Side Layer (Offset Down-Right) -->
-    <g transform="translate(7, 9)" fill="url(#monogramSide)">
-      <use href="#topHalf"/>
-      <use href="#topHalf" transform="rotate(180 400 400)"/>
-    </g>
-
-    <!-- Front White/Silver Face -->
-    <g fill="url(#monogramFace)">
-      <use href="#topHalf"/>
-      <use href="#topHalf" transform="rotate(180 400 400)"/>
-    </g>
-
-    <!-- Crisp White Top-Left Bevel Highlights -->
-    <g fill="none" stroke="#ffffff" stroke-opacity="0.9" stroke-width="2">
-      <rect x="375" y="164" width="50" height="104"/>
-      <rect x="375" y="210" width="186" height="50"/>
-      <polygon points="548,212 560,212 560,260 428,408"/>
-      <polygon points="232,212 302,212 267,270 232,270"/>
-    </g>
-  </g>
-
-  <!-- Subtle Central Diagonal Bevel Line -->
-  <line x1="550" y1="236" x2="250" y2="564" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.5"/>
-
-  <!-- ================= "USDT.z" BOTTOM TEXT ================= -->
-  <g filter="url(#textShadow)">
-    <!-- Slightly Arched Path for Bottom Text -->
-    <path id="usdtTextPath" d="M 294,665 Q 400,745 506,665" fill="none"/>
-    <text font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif"
-          font-size="44"
-          font-weight="900"
-          fill="url(#silverRing)"
-          stroke="#022411"
-          stroke-width="1.5"
-          letter-spacing="2">
-      <textPath href="#usdtTextPath" startOffset="50%" text-anchor="middle">
-        USDT.z
-      </textPath>
-    </text>
-  </g>
+  <!-- Bottom USDT.z Text -->
+  <text x="50" y="90.5" text-anchor="middle" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="7.5" letter-spacing="0.6">USDT.z</text>
 </svg>
