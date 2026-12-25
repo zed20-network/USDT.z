@@ -1,40 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 100 100">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
   <defs>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#f7e38d"/>
-      <stop offset="50%" stop-color="#c99e32"/>
-      <stop offset="100%" stop-color="#f3d673"/>
+    <linearGradient id="goldOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8A6619"/>
+      <stop offset="25%" stop-color="#E5C158"/>
+      <stop offset="50%" stop-color="#B08424"/>
+      <stop offset="75%" stop-color="#F2D479"/>
+      <stop offset="100%" stop-color="#7A5812"/>
     </linearGradient>
-    <radialGradient id="greenBg" cx="50%" cy="45%" r="55%">
-      <stop offset="0%" stop-color="#0d9b54"/>
-      <stop offset="100%" stop-color="#04592c"/>
+    <linearGradient id="goldInner" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9A721E"/>
+      <stop offset="50%" stop-color="#F6DC88"/>
+      <stop offset="100%" stop-color="#8A6417"/>
+    </linearGradient>
+    <radialGradient id="greenBg" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#008547"/>
+      <stop offset="75%" stop-color="#006635"/>
+      <stop offset="100%" stop-color="#004D27"/>
     </radialGradient>
-    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
-      <feDropShadow dx="1.2" dy="1.6" stdDeviation="1" flood-color="#01240f" flood-opacity="0.75"/>
+    <filter id="dropShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="6" dy="8" stdDeviation="8" flood-color="#002B15" flood-opacity="0.55"/>
     </filter>
   </defs>
 
-  <!-- Outer Gold Coin Rim -->
-  <circle cx="50" cy="50" r="48" fill="url(#gold)" stroke="#8c6816" stroke-width="1.5"/>
-  <circle cx="50" cy="50" r="43" fill="url(#greenBg)" stroke="#e6c465" stroke-width="1.5"/>
+  <circle cx="512" cy="512" r="498" fill="url(#goldOuter)"/>
+  <circle cx="512" cy="512" r="478" fill="url(#goldInner)"/>
+  <circle cx="512" cy="512" r="434" fill="url(#greenBg)"/>
 
-  <!-- Inner White/Silver Arc -->
-  <path d="M 36 86 A 38 38 0 1 1 64 86" fill="none" stroke="#e2e8f0" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 378 881 A 393 393 0 1 1 646 881" fill="none" stroke="#F4F7F5" stroke-width="16" stroke-linecap="round"/>
 
-  <!-- Monogram Group with 3D Shadow -->
-  <g filter="url(#shadow)">
-    <!-- Dollar S-Curve -->
-    <path d="M 55 31 A 11 10 0 1 0 43 49 L 57 52 A 11 10 0 1 1 45 70" fill="none" stroke="#f8fafc" stroke-width="7.5" stroke-linecap="butt"/>
-
-    <!-- Vertical Dollar Bar -->
-    <rect x="46.5" y="21" width="7" height="58" fill="#f8fafc"/>
-
-    <!-- Z Monogram & Corner Accents -->
-    <path d="M 33 27 H 71 L 32 72 H 69" fill="none" stroke="#f8fafc" stroke-width="7.5" stroke-linejoin="miter" stroke-linecap="butt"/>
-    <polygon points="29,27 38,27 29,36" fill="#f8fafc"/>
-    <polygon points="71,72 62,72 71,63" fill="#f8fafc"/>
+  <g filter="url(#dropShadow)" fill="#FFFFFF">
+    <rect x="476" y="215" width="72" height="594"/>
+    <polygon points="338,238 788,238 788,266 565,522 522,476 626,315 344,315 297,366 297,276 338,276"/>
+    <polygon points="462,496 508,538 408,698 678,698 726,646 726,736 686,736 686,775 244,775"/>
+    <path d="M 488 282 A 136 136 0 0 0 488 546 L 488 470 A 62 62 0 0 1 488 345 Z"/>
+    <path d="M 526 490 A 138 138 0 0 1 526 755 L 526 688 A 65 65 0 0 0 526 551 Z"/>
   </g>
 
-  <!-- Bottom USDT.z Text -->
-  <text x="50" y="90.5" text-anchor="middle" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="7.5" letter-spacing="0.6">USDT.z</text>
+  <text x="512" y="926" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="500" letter-spacing="8">USDT.z</text>
 </svg>
